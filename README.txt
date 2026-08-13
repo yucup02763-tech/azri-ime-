@@ -1,0 +1,1 @@
+Mobil tam ekran sürüm. index.html ve arka_plan.jpg aynı klasörde kalmalı.

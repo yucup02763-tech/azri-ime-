@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#170908">
+<title>Azra 🤍</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;width:100%;min-height:100%;overflow-x:hidden;overflow-y:auto;-webkit-overflow-scrolling:touch}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#fff;background:#160908}
+.bg{position:fixed;inset:0;background:url("arka_plan.jpg") center center/cover no-repeat;z-index:0}
+.shade{position:fixed;inset:0;background:linear-gradient(to bottom,rgba(8,3,3,.10),rgba(8,3,3,.16) 45%,rgba(8,3,3,.36));z-index:1}
+#fx{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:4}
+main{position:relative;z-index:3;width:100%;min-height:115dvh;display:flex;align-items:flex-end;justify-content:center;padding:
+max(16px,env(safe-area-inset-top)) 16px max(70px,env(safe-area-inset-bottom))}
+.card{width:min(100%,430px);min-height:260px;padding:25px 20px 20px;border-radius:27px;
+background:linear-gradient(145deg,rgba(24,7,10,.60),rgba(13,5,7,.72));
+border:1px solid rgba(255,174,170,.48);backdrop-filter:blur(7px);
+box-shadow:0 18px 60px rgba(0,0,0,.45);text-align:center;display:flex;align-items:center;justify-content:center}
+.inner{width:100%;animation:enter .65s cubic-bezier(.2,.8,.2,1)}
+@keyframes enter{from{opacity:0;transform:translateY(14px) scale(.985)}to{opacity:1;transform:none}}
+.icon{font-size:43px;filter:drop-shadow(0 0 15px rgba(255,130,145,.75));animation:pulse 1.9s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.1)}}
+h1,h2{font-family:Georgia,serif;font-weight:400;margin:8px 0 10px;text-shadow:0 2px 14px #000}
+h1{font-size:35px}h2{font-size:27px;line-height:1.22}
+p{font-size:17px;line-height:1.48;margin:8px 0 17px;color:#fff3ef;text-shadow:0 2px 8px #000}
+button{width:100%;min-height:52px;border:0;border-radius:17px;margin-top:8px;padding:13px 16px;
+font-size:16px;font-weight:750;color:white;background:linear-gradient(135deg,#d94f70,#ff8179);
+box-shadow:0 9px 26px rgba(216,66,94,.32)}
+button.alt{background:rgba(20,8,10,.62);border:1px solid rgba(255,138,151,.7);box-shadow:none}
+.final-bouquet{width:min(82vw,330px);max-height:52dvh;object-fit:cover;border-radius:24px;
+border:1px solid rgba(255,210,210,.5);box-shadow:0 15px 50px #000b,0 0 25px rgba(255,70,100,.18);
+margin:0 auto 12px;display:block}
+.photo{width:min(74vw,270px);max-height:45dvh;object-fit:cover;border-radius:22px;
+border:1px solid rgba(255,255,255,.35);box-shadow:0 14px 40px #0009;margin:2px auto 13px;display:block}
+.counter{position:absolute;top:max(15px,env(safe-area-inset-top));right:16px;z-index:5;
+padding:7px 11px;border-radius:999px;background:#12090a80;border:1px solid #ffffff40;font-size:12px}
+.float{position:absolute;bottom:-35px;animation:rise 5s linear forwards;filter:drop-shadow(0 0 7px #ff8b9b)}
+@keyframes rise{to{transform:translateY(-115vh) rotate(30deg);opacity:0}}
+.bouquet{font-size:88px;line-height:1;margin:4px 0 10px;
+filter:drop-shadow(0 0 18px rgba(255,90,110,.75));animation:bouquet 2.2s ease-in-out infinite}
+@keyframes bouquet{50%{transform:translateY(-5px) scale(1.05)}}
+@media (max-height:680px){.card{min-height:225px;padding:18px}.icon{font-size:36px}h2{font-size:23px}p{font-size:15px}}
+
+.romantic-glow{position:fixed;inset:-20%;z-index:2;pointer-events:none;
+background:radial-gradient(circle at 50% 72%,rgba(255,98,125,.16),transparent 30%),
+radial-gradient(circle at 25% 20%,rgba(255,190,150,.10),transparent 25%);
+animation:glowMove 7s ease-in-out infinite alternate}
+@keyframes glowMove{to{transform:translateY(-2%) scale(1.05);opacity:.72}}
+.sparkle{position:absolute;color:#ffe6d7;text-shadow:0 0 10px #ff9b9b;animation:spark 3s ease-in-out forwards}
+@keyframes spark{0%{opacity:0;transform:scale(.4)}40%{opacity:1}100%{opacity:0;transform:translateY(-50px) scale(1.2)}}
+.card{animation:cardGlow 4s ease-in-out infinite alternate}
+@keyframes cardGlow{to{box-shadow:0 18px 65px rgba(0,0,0,.45),0 0 30px rgba(255,102,125,.18)}}
+button{transition:transform .2s ease,filter .2s ease}
+button:active{transform:scale(.97);filter:brightness(1.12)}
+
+/* Romantic visual upgrade — text content unchanged */
+.vignette{position:fixed;inset:0;z-index:2;pointer-events:none;
+box-shadow:inset 0 0 100px rgba(18,2,8,.48)}
+.moon-glow{position:fixed;width:180px;height:180px;border-radius:50%;z-index:2;pointer-events:none;
+right:-55px;top:8%;background:radial-gradient(circle,rgba(255,220,190,.18),rgba(255,140,155,.06) 45%,transparent 70%);
+filter:blur(2px);animation:moonPulse 5s ease-in-out infinite alternate}
+@keyframes moonPulse{to{transform:scale(1.15);opacity:.65}}
+.ribbon-heart{position:absolute;pointer-events:none;z-index:4;color:#ffd8dc;
+text-shadow:0 0 12px rgba(255,110,140,.95);animation:heartDrift 6.5s linear forwards}
+@keyframes heartDrift{
+0%{opacity:0;transform:translateY(15px) rotate(-8deg) scale(.7)}
+15%{opacity:.75}80%{opacity:.55}
+100%{opacity:0;transform:translateY(-150px) rotate(12deg) scale(1.2)}
+}
+.card:after{content:"♡";position:absolute;right:16px;top:13px;font-size:22px;color:rgba(255,205,210,.42);
+text-shadow:0 0 13px rgba(255,100,130,.65);animation:tinyHeart 2.2s ease-in-out infinite}
+@keyframes tinyHeart{50%{transform:scale(1.18);opacity:.9}}
+
+</style>
+</head>
+<body>
+<div class="bg"></div><div class="shade"></div><div class="romantic-glow"></div><div class="vignette"></div><div class="moon-glow"></div><div id="fx"></div><div class="counter" id="counter">1 / 6</div>
+<audio id="music" src="muzik.mp3" preload="auto" loop></audio>
+<main><section class="card" id="card"></section></main>
+<script>
+const pages=[
+["♡","Azra...","Küstüğünü söyledin ya..."],
+["💔","Küstüğünü söyledin ya...","Öylece bırakmak içime sinmedi."],
+["💗","Çünkü...","Senin o güzel enerjinin yerini küslük hiç almıyor."],
+["✨","Şunu da bil...","Bazen küçücük bir mesajın bile insanın gününü güzelleştirebiliyor."],
+["🌷","Ve sen...","Gülümsediğinde her şey biraz daha güzel, biraz daha sıcak geliyor."],
+["💌","Belki küçük bir şakaydı ama...","Seni üzdüysem, bunu telafi etmek istedim."],
+["🤍","O yüzden...","Küslüğünü görmezden gelmek yerine, gönlünü güzelce almak istedim."],
+["🌸","Bu küçücük yeri...","Sadece yüzünde minicik de olsa bir gülümseme olsun diye hazırladım."],
+["🌹","Bir de şunu bırakayım...","Bugünün en güzel detayı, tekrar gülümsemen olsun."]
+];
+let i=0, card=document.getElementById("card"), counter=document.getElementById("counter");
+const music=document.getElementById("music");
+music.volume=0.16;
+function startMusic(){ music.play().catch(()=>{}); }
+window.addEventListener("load",startMusic);
+document.addEventListener("pointerdown",startMusic,{once:true});
+function render(){
+ let x=pages[i]; counter.textContent=(i===0?1:i+2)+" / 11";
+ card.innerHTML=`<div class="inner"><div class="icon">${x[0]}</div><h2>${x[1]}</h2><p>${x[2]}</p><button onclick="next()">Devam et ✨</button></div>`;
+}
+function next(){
+ fx(10);
+ if(i===0){ photoPage(); return; }
+ if(i<pages.length-1){i++;render()}else finalPage()
+}
+function photoPage(){
+ counter.textContent="2 / 11";
+ card.innerHTML=`<div class="inner"><img class="photo" src="azra_foto.jpg" alt=""><p>🌸</p><button onclick="afterPhoto()">Devam et ✨</button></div>`;
+ startMusic();
+}
+function afterPhoto(){ i=1; render(); }
+function finalPage(){
+ counter.textContent="11 / 11";
+ card.innerHTML=`<div class="inner"><div class="icon">🤍</div><h1>Gönlünü aldım mı güzelim?</h1>
+ <button onclick="yes()">Aldın 💗</button><button class="alt" onclick="more()">Biraz daha uğraş 😌</button><p id="answer"></p></div>`;
+}
+function fx(n){for(let k=0;k<n;k++){let e=document.createElement("span");e.className="float";e.textContent=Math.random()>.55?"♡":"🌸";e.style.left=Math.random()*100+"vw";e.style.fontSize=(14+Math.random()*18)+"px";e.style.animationDelay=Math.random()*.5+"s";document.getElementById("fx").appendChild(e);setTimeout(()=>e.remove(),6000)}}
+function yes(){
+ fx(45);
+ counter.textContent="🌹";
+ card.innerHTML=`<div class="inner"><img class="final-bouquet" src="gercekci_gul_demeti.jpg" alt="Gül demeti">
+ <h2>Bu da sana güzelim… 🌹</h2>
+ <p>Küslük bittiğine göre, sana kocaman bir demet gül bırakıyorum. 🤍</p></div>`;
+}
+function more(){fx(18);document.getElementById("answer").textContent="Tamam güzelim 😌 Bir gülüşünü alana kadar pes etmek yok. 🌸"}
+
+function ambient(){
+ const host=document.getElementById("fx");
+ let e=document.createElement("span");
+ e.className="sparkle";
+ e.textContent=Math.random()>.45?"✦":"♡";
+ e.style.left=(5+Math.random()*90)+"vw";
+ e.style.top=(8+Math.random()*75)+"vh";
+ e.style.fontSize=(10+Math.random()*14)+"px";
+ host.appendChild(e);
+ setTimeout(()=>e.remove(),3200);
+}
+setInterval(ambient,650);
+
+function romanticHeart(){
+ const host=document.getElementById("fx");
+ const e=document.createElement("span");
+ e.className="ribbon-heart";
+ e.textContent=Math.random()>.35?"♡":"✦";
+ e.style.left=(4+Math.random()*92)+"vw";
+ e.style.top=(30+Math.random()*62)+"vh";
+ e.style.fontSize=(13+Math.random()*18)+"px";
+ host.appendChild(e);
+ setTimeout(()=>e.remove(),7000);
+}
+setInterval(romanticHeart,1100);
+
+render();
+</script>
+</body></html>
